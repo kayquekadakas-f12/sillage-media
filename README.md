@@ -8,4 +8,4 @@ Optimized bottle imagery (`320×420` WebP) derived from the MIT-licensed [`doeve
 
 `d/` only: MIT License (upstream imagery and metadata attribution: `doevent/perfume`).
 
-`hd/` is **not** covered by the MIT license: it holds store and brand product photos, upscaled to at most 1600 px with Real-ESRGAN (`realesr-general-x4v3`). Rights remain with their respective owners.
+`hd/` is **not** covered by the MIT license: it holds store and brand product photos, upscaled to at most 1600 px (most to 1280 px) with Real-ESRGAN (`realesr-general-x4v3`). Rights remain with their respective owners.
